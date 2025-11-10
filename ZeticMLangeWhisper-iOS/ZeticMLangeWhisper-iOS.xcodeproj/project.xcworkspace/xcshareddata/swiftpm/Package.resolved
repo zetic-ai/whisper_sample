@@ -1,0 +1,15 @@
+{
+  "originHash" : "1ccdce99755d9c339efcab2afc28c29d5211958f7c47178818116ffd1f527e35",
+  "pins" : [
+    {
+      "identity" : "zeticmlangeios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/zetic-ai/zeticmlangeios",
+      "state" : {
+        "revision" : "6f955e6e1f96f5787355ed24d5aa48418aaa1bb4",
+        "version" : "1.4.5"
+      }
+    }
+  ],
+  "version" : 3
+}
